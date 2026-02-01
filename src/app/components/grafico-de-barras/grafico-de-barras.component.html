@@ -1,0 +1,10 @@
+<div class="chart-card">
+  <h2>{{ titulo }}</h2>
+  <canvas
+    baseChart
+    [type]="barChartConfig?.type"
+    [data]="barChartConfig?.data"
+    [options]="barChartConfig?.options"
+  >
+  </canvas>
+</div>
